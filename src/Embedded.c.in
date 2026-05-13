@@ -1,0 +1,45 @@
+// All runtime assets are baked into the binary via C23 #embed.
+// This is a configure-time template; CMake substitutes @FURBERUS_ASSET_DIR@
+// with the absolute path to assets/ so #embed works on every compiler
+// without needing per-toolchain --embed-dir flags.
+#include "Embedded.h"
+
+const unsigned char furberus_earth_jpg[] = {
+#embed "@FURBERUS_ASSET_DIR@/earth.jpg"
+};
+const size_t furberus_earth_jpg_size = sizeof(furberus_earth_jpg);
+
+const unsigned char furberus_ne_geojson[] = {
+#embed "@FURBERUS_ASSET_DIR@/ne_110m_admin_0_countries.geojson"
+};
+const size_t furberus_ne_geojson_size = sizeof(furberus_ne_geojson);
+
+const char furberus_shader_globe_vert[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/globe.vert"
+};
+const size_t furberus_shader_globe_vert_size = sizeof(furberus_shader_globe_vert);
+
+const char furberus_shader_globe_frag[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/globe.frag"
+};
+const size_t furberus_shader_globe_frag_size = sizeof(furberus_shader_globe_frag);
+
+const char furberus_shader_lines_vert[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/lines.vert"
+};
+const size_t furberus_shader_lines_vert_size = sizeof(furberus_shader_lines_vert);
+
+const char furberus_shader_lines_frag[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/lines.frag"
+};
+const size_t furberus_shader_lines_frag_size = sizeof(furberus_shader_lines_frag);
+
+const char furberus_shader_unit_vert[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/unit.vert"
+};
+const size_t furberus_shader_unit_vert_size = sizeof(furberus_shader_unit_vert);
+
+const char furberus_shader_unit_frag[] = {
+#embed "@FURBERUS_ASSET_DIR@/shaders/unit.frag"
+};
+const size_t furberus_shader_unit_frag_size = sizeof(furberus_shader_unit_frag);

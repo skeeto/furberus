@@ -1,0 +1,7 @@
+build/
+build-*/
+.cache/
+.DS_Store
+*.swp
+assets/earth.jpg
+imgui.ini
